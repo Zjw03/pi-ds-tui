@@ -4,6 +4,8 @@ dsh-tui style UI for [pi](https://github.com/earendil-works/pi), built only on p
 
 The look and layout are modelled on [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI), the DeepSeek TUI plugin. See [Credits](#credits).
 
+![pi-ds-tui running in pi](img/front.png)
+
 > Status: **feature-complete for the dsh look**. The package ships a dsh-style footer, header, editor prefix, working row, Markdown dialect rendering, tool cards and an inline settings panel. Permission prompts, the todo panel and status-line reporting are intentionally not implemented; install dedicated extensions for those. `npm run verify` also runs a switch matrix and a docs consistency gate.
 
 ## Install
